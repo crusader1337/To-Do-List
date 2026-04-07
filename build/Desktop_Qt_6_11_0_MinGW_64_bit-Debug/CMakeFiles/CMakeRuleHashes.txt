@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+1f52a5396ff6e89c6a8b735ba219755a CMakeFiles/ToDoList_Widgets_autogen
+8d72ef241caa21efcd1bef17d56138a4 ToDoList_Widgets_autogen/timestamp

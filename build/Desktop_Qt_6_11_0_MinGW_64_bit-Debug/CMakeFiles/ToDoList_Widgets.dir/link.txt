@@ -1,0 +1,3 @@
+D:\programs\QT\Tools\CMake_64\bin\cmake.exe -E rm -f CMakeFiles\ToDoList_Widgets.dir/objects.a
+D:\programs\QT\Tools\mingw1310_64\bin\ar.exe qc CMakeFiles\ToDoList_Widgets.dir/objects.a @CMakeFiles\ToDoList_Widgets.dir\objects1.rsp
+D:\programs\QT\Tools\mingw1310_64\bin\g++.exe -g -mwindows -Wl,--whole-archive CMakeFiles\ToDoList_Widgets.dir/objects.a -Wl,--no-whole-archive -o ToDoList_Widgets.exe -Wl,--out-implib,libToDoList_Widgets.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\ToDoList_Widgets.dir\linkLibs.rsp
